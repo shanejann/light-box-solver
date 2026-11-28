@@ -1,6 +1,6 @@
 # Light Box Solver
 
-A small desktop app that solves the **light box puzzle** from Old School RuneScape.
+A small desktop app that assists in solving the **light box puzzle** from Old School RuneScape.
 
 The puzzle is a 5×5 grid of lights controlled by eight buttons (A–H). Each button toggles a hidden
 pattern of lights, and the goal is to get every light on. The patterns aren't shown, so you normally
